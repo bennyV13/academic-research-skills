@@ -837,9 +837,25 @@ id = "1239-numbered-style-unconfirmed"
 path = "tests/test_citation_numbered_style_1239.py"
 
 [[pytest]]
+id = "1250-step2-citation-keys"
+path = "tests/test_citation_step2_keys_1250.py"
+
+[[pytest]]
+id = "1274-report-only-revision-deliverables"
+path = "tests/test_citation_report_only_revision_1274.py"
+
+[[pytest]]
+id = "1295-citation-reference-alignment"
+path = "tests/test_citation_reference_alignment_1295.py"
+
+[[pytest]]
 id = "1137-source-verification-agent-spec"
 path = "scripts/test_source_verification_agent_spec.py"
 
 [[pytest]]
 id = "1108-manuscript-retraction-check"
 path = "scripts/test_check_manuscript_retractions.py"
+
+[[pytest]]
+id = "1323-obsidian-frontmatter-eof"
+path = "scripts/adapters/tests/test_obsidian.py"
